@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BF Controls Engineering Ltd - Request a Quote</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <img src="images/logo.jpeg" alt="BF Controls Logo" class="logo">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <a href="quote.html" class="quote-btn">Request a Quote</a>
+        </div>
+    </header>
+
+    <div id="progress-bar"></div>
+
+    <!-- Hero Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Request a Quote</h1>
+                    <p>Get personalized quotes for our engineering services.</p>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Step 1: Select Service</h1>
+                    <p>Choose the service type that matches your needs.</p>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Step 2: Provide Details</h1>
+                    <p>Fill in your contact information and project details.</p>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Step 3: Upload Files</h1>
+                    <p>Attach any relevant images or documents.</p>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Step 4: Submit</h1>
+                    <p>Submit your request and we'll get back to you promptly.</p>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="prev-btn"><</button>
+            <button class="next-btn">></button>
+        </div>
+        <div class="carousel-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+            <span class="indicator" data-slide="4"></span>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-form">
+        <h2>Request a Quote</h2>
+        <form action="#" method="post" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="service">Service Type</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a Service</option>
+                    <option value="construction">Construction</option>
+                    <option value="plc">PLC Programming and Troubleshooting</option>
+                    <option value="hmi">HMI Programming & Integration</option>
+                    <option value="scada">SCADA System Designs</option>
+                    <option value="automation">Factory Process Automation</option>
+                    <option value="instrumentation">Instrumentation Works</option>
+                    <option value="vfd">Variable Frequency Drives (VFD/VSD)</option>
+                    <option value="softstarters">Soft-starters Programming and Installation</option>
+                    <option value="solar">Design, Supply and Installation of Solar System</option>
+                    <option value="generator">Installation, Troubleshooting and Generator Services</option>
+                    <option value="ats">Building of Automatic Change-overs/ATS</option>
+                    <option value="mcc">Building of Motor Control Center (MCC) Panels</option>
+                    <option value="wiring">Domestic, Commercial and Industrial Wiring</option>
+                    <option value="phase">Automatic Phase Sequence Correctors Panels</option>
+                    <option value="distribution">Distribution Panels</option>
+                    <option value="other">Other Engineering Solutions</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="image">Upload Image (Optional)</label>
+                <input type="file" id="image" name="image" accept="image/*">
+            </div>
+            <button type="submit" class="btn-primary">Submit Quote Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>BF Controls Engineering Ltd</h3>
+                <p>Delivering innovative control systems, PLC/SCADA solutions, HMI interfaces, MCC panels, Automatic Transfer Switches/ATS and solar installations.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="quote.html">Request Quote</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>Phone: +233 XX XXX XXXX</p>
+                <p>Email: info@bfcontrols.com</p>
+                <p>Location: POKUASI, Wendy Hills, Ghana</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-media">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BF Controls Engineering Ltd. All rights reserved. | Company Registration: CS231141025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
